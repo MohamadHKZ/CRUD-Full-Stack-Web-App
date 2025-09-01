@@ -112,7 +112,7 @@ To set up and run this project locally, follow these steps:
     cd CRUD Frontend
     ```
 
-2.  **Open `index.html`**: Open the `index.html` file in a web browser. This frontend was developed using vanilla JavaScript, HTML, and CSS, without relying on any external frameworks or libraries. This approach was taken to gain a deeper understanding of core web technologies and the complexities involved in building user interfaces from scratch. Ensure the backend is running before accessing the frontend.
+2.  **Open `index.html`**: Open the `index.html` file in a web browser (make sure to use live server so fetch can work). This frontend was developed using vanilla JavaScript, HTML, and CSS, without relying on any external frameworks or libraries. This approach was taken to gain a deeper understanding of core web technologies and the complexities involved in building user interfaces from scratch. Ensure the backend is running before accessing the frontend.
 
 ## Usage
 
