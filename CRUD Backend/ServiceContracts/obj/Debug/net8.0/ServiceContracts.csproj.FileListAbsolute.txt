@@ -1,0 +1,15 @@
+C:\Users\Mohamad Hashem\Desktop\CRUD Project\ServiceContracts\bin\Debug\net8.0\ServiceContracts.deps.json
+C:\Users\Mohamad Hashem\Desktop\CRUD Project\ServiceContracts\bin\Debug\net8.0\ServiceContracts.dll
+C:\Users\Mohamad Hashem\Desktop\CRUD Project\ServiceContracts\bin\Debug\net8.0\ServiceContracts.pdb
+C:\Users\Mohamad Hashem\Desktop\CRUD Project\ServiceContracts\bin\Debug\net8.0\Entities.dll
+C:\Users\Mohamad Hashem\Desktop\CRUD Project\ServiceContracts\bin\Debug\net8.0\Entities.pdb
+C:\Users\Mohamad Hashem\Desktop\CRUD Project\ServiceContracts\obj\Debug\net8.0\ServiceContracts.csproj.AssemblyReference.cache
+C:\Users\Mohamad Hashem\Desktop\CRUD Project\ServiceContracts\obj\Debug\net8.0\ServiceContracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mohamad Hashem\Desktop\CRUD Project\ServiceContracts\obj\Debug\net8.0\ServiceContracts.AssemblyInfoInputs.cache
+C:\Users\Mohamad Hashem\Desktop\CRUD Project\ServiceContracts\obj\Debug\net8.0\ServiceContracts.AssemblyInfo.cs
+C:\Users\Mohamad Hashem\Desktop\CRUD Project\ServiceContracts\obj\Debug\net8.0\ServiceContracts.csproj.CoreCompileInputs.cache
+C:\Users\Mohamad Hashem\Desktop\CRUD Project\ServiceContracts\obj\Debug\net8.0\ServiceC.04662A29.Up2Date
+C:\Users\Mohamad Hashem\Desktop\CRUD Project\ServiceContracts\obj\Debug\net8.0\ServiceContracts.dll
+C:\Users\Mohamad Hashem\Desktop\CRUD Project\ServiceContracts\obj\Debug\net8.0\refint\ServiceContracts.dll
+C:\Users\Mohamad Hashem\Desktop\CRUD Project\ServiceContracts\obj\Debug\net8.0\ServiceContracts.pdb
+C:\Users\Mohamad Hashem\Desktop\CRUD Project\ServiceContracts\obj\Debug\net8.0\ref\ServiceContracts.dll

@@ -1,0 +1,20 @@
+#updatePersonForm {
+    display: grid;
+    width: 40%;
+    grid-template-columns: auto 1fr;
+    gap: 15px;
+    align-items: center;
+}
+
+form label {
+    text-align: center;
+}
+
+textarea {
+    resize: none;
+}
+
+
+#updateButton {
+    justify-self: center;
+}

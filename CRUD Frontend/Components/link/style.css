@@ -1,0 +1,8 @@
+.link {
+    color: rgb(0, 130, 167);
+    text-decoration: underline;
+}
+
+.link:active {
+    color: rgb(0, 200, 255);
+}

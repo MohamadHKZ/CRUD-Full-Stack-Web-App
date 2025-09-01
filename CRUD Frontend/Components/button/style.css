@@ -1,0 +1,51 @@
+.button {
+    background-color: rgb(102, 117, 250);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    width: fit-content;
+    height: fit-content;
+}
+
+.button:hover {
+    filter: brightness(0.9);
+    transition: filter 0.3s ease;
+}
+
+#addPersonButton {
+    text-align: center;
+    margin: 0px 10px;
+    align-self: center;
+    background-color: rgb(0, 155, 34);
+}
+
+#addPersonButton::after {
+    content: "";
+    width: 5px;
+    height: 25px;
+    display: block;
+    background-color: rgb(0, 255, 13);
+    position: relative;
+    margin: 0px auto;
+}
+
+#addPersonButton::before {
+    content: "";
+    width: 5px;
+    height: 25px;
+    display: block;
+    background-color: rgb(0, 255, 13);
+    position: relative;
+    margin: 0px auto;
+    rotate: 90deg;
+    top: 43px;
+}
+
+#addPersonButton:hover::after,
+#addPersonButton:hover::before {
+    box-shadow: 0px 0px 5px 2px #33ff00;
+    transition: box-shadow 0.3s ease;
+}

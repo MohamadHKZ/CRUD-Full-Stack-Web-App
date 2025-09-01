@@ -1,0 +1,11 @@
+#navbar {
+    background-color: #333333;
+    color: white;
+    padding: 10px;
+    grid-area: 1/1/1/span 2;
+}
+
+#main-header {
+    margin: 0;
+    display: inline;
+}

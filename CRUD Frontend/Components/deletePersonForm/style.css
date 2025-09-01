@@ -1,0 +1,16 @@
+ #deletePersonForm label {
+     text-align: center;
+ }
+
+ #deletePersonForm textarea {
+     resize: none;
+ }
+
+ #deletePersonForm label {
+     margin: 0px 10px;
+ }
+
+ #deletePersonForm input {
+     margin-right: 10px;
+     width: 250px;
+ }
